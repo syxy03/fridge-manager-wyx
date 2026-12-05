@@ -1,0 +1,12 @@
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+*.swp
+
+# 依赖（本项目为纯静态页面，无需构建，仅作兜底）
+node_modules/
+package-lock.json

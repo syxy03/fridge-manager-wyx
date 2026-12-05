@@ -40,10 +40,23 @@ python -m http.server 8000
 
 ## 部署到 GitHub Pages
 
-1. 新建 GitHub 仓库，把本目录所有文件上传到仓库根目录（包括 `.nojekyll`）。
-2. 进入仓库 **Settings → Pages**。
-3. Build and deployment 里选择 **Deploy from a branch**，Branch 选 `main`，目录选 `/(root)`，保存。
-4. 等待部署完成后访问 `https://<用户名>.github.io/<仓库名>/`。
+先把仓库推到 GitHub（仓库名建议 `fridge-manager`，可见性选 **Public**，免费的 Pages 只支持公开仓库）：
+
+```bash
+cd fridge-manager
+git remote add origin https://github.com/<用户名>/fridge-manager.git
+git push -u origin main
+```
+
+首次 push 会弹出 GitHub 登录窗口，登录一次即可（凭据由 Git Credential Manager 记住）。
+
+然后在仓库里开启 Pages：
+
+1. 进入 **Settings → Pages**。
+2. Build and deployment 里选择 **Deploy from a branch**，Branch 选 `main`，目录选 `/(root)`，保存。
+3. 等 1–2 分钟，访问 `https://<用户名>.github.io/fridge-manager/`。
+
+仓库根目录的 `.nojekyll` 用来跳过 Jekyll 处理，别删掉；所有资源都是相对路径，放在仓库根目录或子目录都能正常加载。
 
 如果想用自己的域名，在 Pages 设置里填写自定义域名并配置 DNS 即可。
 

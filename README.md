@@ -40,11 +40,11 @@ python -m http.server 8000
 
 ## 部署到 GitHub Pages
 
-先把仓库推到 GitHub（仓库名建议 `fridge-manager`，可见性选 **Public**，免费的 Pages 只支持公开仓库）：
+先把仓库推到 GitHub（本仓库名 `fridge-manager-wyx`，可见性选 **Public**，免费的 Pages 只支持公开仓库）：
 
 ```bash
-cd fridge-manager
-git remote add origin https://github.com/<用户名>/fridge-manager.git
+cd fridge-manager-wyx
+git remote add origin https://github.com/syxy03/fridge-manager-wyx.git
 git push -u origin main
 ```
 
@@ -54,7 +54,7 @@ git push -u origin main
 
 1. 进入 **Settings → Pages**。
 2. Build and deployment 里选择 **Deploy from a branch**，Branch 选 `main`，目录选 `/(root)`，保存。
-3. 等 1–2 分钟，访问 `https://<用户名>.github.io/fridge-manager/`。
+3. 等 1–2 分钟，访问 `https://syxy03.github.io/fridge-manager-wyx/`。
 
 仓库根目录的 `.nojekyll` 用来跳过 Jekyll 处理，别删掉；所有资源都是相对路径，放在仓库根目录或子目录都能正常加载。
 

@@ -845,3 +845,47 @@ body.managing .app-shell { padding-bottom: calc(var(--tab-safe) + 140px); }
   .spinner { animation: none; }
   .btn { transition: none; }
 }
+
+/* ===== 项目说明入口：一键跳转到 GitHub 仓库说明页 ===== */
+.about-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+.about-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.about-text strong { font-size: 14px; color: var(--green-900); font-weight: 600; }
+.about-text span { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.btn.btn-repo {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 20px;
+  font-size: 15px;
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+.btn.btn-repo:hover { background: var(--green-50); border-color: var(--green-500); }
+.btn.btn-repo:active { transform: translateY(1px); }
+.repo-arrow { font-size: 16px; line-height: 1; }
+
+@media (max-width: 480px) {
+  .about-bar { flex-direction: column; align-items: stretch; gap: 10px; padding: 14px; }
+  .btn.btn-repo { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn.btn-repo { transition: none; }
+}
